@@ -1,0 +1,81 @@
+﻿===== First Image OCR Result =====
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla et libero vel lacus ultricies rutrum.
+Morbi nisl. Aliguam laoreet vulputate tortor. Suspendisse blandit. Morbi sodales, odio in
+pretium volutpat, tellus metus malesuada nisl, in convallis metus est ac erat. Proin nisi. Mauris
+id arcu. Ut blandit suscipit nisi. Integer pellentesque sollicitudin elit. Vestibulum ante ipsum
+primis in faucibus orci luctus et ultrices posuere cubilia Curae;
+
+Nunc urna diam, commodo ut, ullamcorper guis, elementum ac, tellus. Donec pulvinar porttitor
+nibh. Etiam lobortis fringilla felis. Quisque sit amet turpis. Praesent quis dui. Class aptent taciti
+sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Phasellus vulputate.
+Suspendisse velit tellus, sodales sed, ornare non, hendrerit eu, quam. Aliquam erat volutpat.
+Aenean orci magna, posuere vel, gravida vitae, fermentum vitae, diam. Proin faucibus neque
+vel augue. Nulla sit amet dui a lacus tempus facilisis.
+
+Praesent feugiat, tellus nec mollis ultrices, eros felis consequat magna, a mattis enim dolor in
+mauris. Vestibulum in erat id augue ornare dapibus. Nam lobortis orci. Vestibulum pulvinar
+semper elit. Suspendisse at justo. Nullam vehicula. Nam metus sapien, facilisis eu, volutpat ut,
+volutpat ac, magna. Integer varius dignissim nisl. Aliquam adipiscing. Curabitur quis magna ac
+turpis aliquam pellentesque. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus
+massa leo, rutrum vitae, bibendum sed, accumsan adipiscing, ligula. Mauris sem dui, accumsan
+quis, euismod at, gravida ac, turpis. Ut tortor. Ut accumsan nisl non nunc. Nullam eget enim ac
+orci pellentesque bibendum. In sem orci, fermentum id, gravida at, interdum id, eros. Sed
+cursus sagittis erat. Maecenas neque tortor, laoreet eu, tempus eu, tincidunt sed, eros.
+
+Ut tincidunt. Sed placerat convallis orci. Quisque mi nunc, tincidunt cursus, gravida sagittis,
+aliquet nec, elit. Sed vel ipsum vel nibh imperdiet lobortis. Proin at diam. Vivamus vulputate
+imperdiet magna. Integer non orci. Sed sed magna et dolor semper vestibulum. Pellentesque
+dui massa, interdum in, faucibus in, hendrerit vitae, massa. Donec posuere. Ut ipsum. Curabitur
+auctor nulla sagittis turpis. Cum sociis natoque penatibus et magnis dis parturient montes,
+nascetur ridiculus mus. Curabitur et leo. Fusce tincidunt massa id eros. Ut id ipsum. Vestibulum
+sodales malesuada tortor. Cras convallis.
+
+Curabitur libero. Nullam pretium, mi ac cursus consectetur, arcu elit tincidunt arcu, non
+venenatis leo. orci nec nulla. Pellentesque habitant morbi tristique senectus et netus et
+malesuada fames ac turpis egestas. Nullam leo. Lorem ipsum dolor sit amet, consectetur
+adipiscing elit. Ut non nisi vel lectus blandit porta. Class aptent taciti sociosqu ad litora torquent
+per conubia nostra, per inceptos himenaeos. Vivamus vulputate arcu id purus. Praesent eget
+elit. Morbi bibendum adipiscing dolor. Phasellus diam. Curabitur tincidunt tempus elit. In ut elit.
+Donec vitae libero. Duis sapien. Donec ac sem. Pellentesque quis tortor et ipsum accumsan
+convallis.
+
+===== Second Image OCR Result =====
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla et libero vel lacus ultricies rutrum.
+Morbi nisl. Aliguam laoreet vulputate tortor. Suspendisse blandit. Morbi sodales, odio in
+pretium volutpat, tellus metus malesuada nisl, in convallis metus est ac erat. Proin nisi. Mauris
+id arcu. Ut blandit suscipit nisi. Integer pellentesque sollicitudin elit. Vestibulum ante ipsum
+primis in faucibus orci luctus et ultrices posuere cubilia Curae;
+
+Nunc urna diam, commodo ut, ullamcorper guis, elementum ac, tellus. Donec pulvinar porttitor
+nibh. Etiam lobortis fringilla felis. Quisque sit amet turpis. Praesent quis dui. Class aptent taciti
+sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Phasellus vulputate.
+Suspendisse velit tellus, sodales sed, ornare non, hendrerit eu, quam. Aliquam erat volutpat.
+Aenean orci magna, posuere vel, gravida vitae, fermentum vitae, diam. Proin faucibus neque
+vel augue. Nulla sit amet dui a lacus tempus facilisis.
+
+Praesent feugiat, tellus nec mollis ultrices, eros felis consequat magna, a mattis enim dolor in
+mauris. Vestibulum in erat id augue ornare dapibus. Nam lobortis orci. Vestibulum pulvinar
+semper elit. Suspendisse at justo. Nullam vehicula. Nam metus sapien, facilisis eu, volutpat ut,
+volutpat ac, magna. Integer varius dignissim nisl. Aliquam adipiscing. Curabitur quis magna ac
+turpis aliquam pellentesque. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus
+massa leo, rutrum vitae, bibendum sed, accumsan adipiscing, ligula. Mauris sem dui, accumsan
+quis, euismod at, gravida ac, turpis. Ut tortor. Ut accumsan nisl non nunc. Nullam eget enim ac
+orci pellentesque bibendum. In sem orci, fermentum id, gravida at, interdum id, eros. Sed
+cursus sagittis erat. Maecenas neque tortor, laoreet eu, tempus eu, tincidunt sed, eros.
+
+Ut tincidunt. Sed placerat convallis orci. Quisque mi nunc, tincidunt cursus, gravida sagittis,
+aliquet nec, elit. Sed vel ipsum vel nibh imperdiet lobortis. Proin at diam. Vivamus vulputate
+imperdiet magna. Integer non orci. Sed sed magna et dolor semper vestibulum. Pellentesque
+dui massa, interdum in, faucibus in, hendrerit vitae, massa. Donec posuere. Ut ipsum. Curabitur
+auctor nulla sagittis turpis. Cum sociis natoque penatibus et magnis dis parturient montes,
+nascetur ridiculus mus. Curabitur et leo. Fusce tincidunt massa id eros. Ut id ipsum. Vestibulum
+sodales malesuada tortor. Cras convallis.
+
+Curabitur libero. Nullam pretium, mi ac cursus consectetur, arcu elit tincidunt arcu, non
+venenatis leo. orci nec nulla. Pellentesque habitant morbi tristique senectus et netus et
+malesuada fames ac turpis egestas. Nullam leo. Lorem ipsum dolor sit amet, consectetur
+adipiscing elit. Ut non nisi vel lectus blandit porta. Class aptent taciti sociosqu ad litora torquent
+per conubia nostra, per inceptos himenaeos. Vivamus vulputate arcu id purus. Praesent eget
+elit. Morbi bibendum adipiscing dolor. Phasellus diam. Curabitur tincidunt tempus elit. In ut elit.
+Donec vitae libero. Duis sapien. Donec ac sem. Pellentesque quis tortor et ipsum accumsan
+convallis.

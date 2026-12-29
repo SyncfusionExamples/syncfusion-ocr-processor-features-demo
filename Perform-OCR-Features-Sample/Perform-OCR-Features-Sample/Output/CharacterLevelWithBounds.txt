@@ -1,0 +1,5 @@
+﻿L {X=146,Y=169,Width=155,Height=185}
+o {X=156,Y=173,Width=167,Height=185}
+r {X=170,Y=173,Width=177,Height=185}
+e {X=178,Y=173,Width=188,Height=185}
+m {X=191,Y=173,Width=208,Height=185}

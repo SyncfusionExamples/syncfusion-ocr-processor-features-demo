@@ -1,0 +1,3 @@
+﻿Recognized Word: Lorem
+Rectangle: {X=146,Y=169,Width=208,Height=185}
+Image saved: D:\Support\Dec2026\29.12.2026\Perform-OCR-Features-Sample\Perform-OCR-Features-Sample\Output\Word.png
