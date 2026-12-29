@@ -16,8 +16,6 @@ The sample reads input images, runs each feature, and saves its results to separ
 | `AsyncOCR()` | Performs OCR asynchronously with `PerformOCRAsync()` | `AsyncOCR.txt` |
 | `MultithreadingWithParallelismLimit()` | Starts two asynchronous OCR operations with `MaxDegreeOfParallelism = 2` | `MultithreadingWithParallelismLimit.txt` |
 
-> **Scope:** This is a feature demonstration, not an automated accuracy or performance benchmark. The character-bounds and word-image examples intentionally use only the first recognized word. The parallel example demonstrates two OCR calls; it does not, by itself, prove that two native Tesseract engines ran simultaneously.
-
 ## Prerequisites
 
 - Visual Studio or a compatible .NET SDK for the target framework of the included console project.
